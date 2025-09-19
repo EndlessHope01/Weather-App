@@ -1,0 +1,15 @@
+meta {
+  name: Forecast
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{host}}{{version1}}/forecast.json?q=tirana
+  body: none
+  auth: inherit
+}
+
+params:query {
+  q: tirana
+}

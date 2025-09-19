@@ -1,0 +1,15 @@
+meta {
+  name: Current Weather
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{host}}{{version1}}/current.json?q=tirana
+  body: none
+  auth: inherit
+}
+
+params:query {
+  q: tirana
+}
